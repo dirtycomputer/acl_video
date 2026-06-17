@@ -1,0 +1,6 @@
+.venv/
+video/media/
+__pycache__/
+*.pyc
+/tmp/
+video/concat_list.txt
